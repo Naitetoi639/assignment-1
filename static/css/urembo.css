@@ -1,0 +1,17 @@
+h2{
+    text-align: left;
+    color: blue;
+}
+table{
+    width:auto%;
+    border-collapse: collapse;
+    margin-left: auto;
+    margin-right: auto;
+}
+td,th{
+    border:1px solid red;
+    padding:2px;
+}
+th{
+    text-align: left;
+}
